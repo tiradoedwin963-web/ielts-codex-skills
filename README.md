@@ -2,23 +2,24 @@
 
 Unofficial Codex skills for IELTS preparation, written primarily for Chinese-speaking learners.
 
-This repository contains four skills:
+This repository contains five skills:
 
 | Skill | Purpose |
 |---|---|
 | `$ielts` | IELTS goal setting, score-route planning, study logs, word review, and routing to training modules |
+| `$ielts-listening` | Listening mistake diagnosis, intensive listening review, answer format checks, and synonym tracking |
 | `$ielts-writing` | Task 1/Task 2 prompt analysis, band-based feedback, sentence-level diagnosis, and revision comparison |
 | `$ielts-reading` | Reading mistake diagnosis, synonym extraction, T/F/NG logic, and passage analysis |
 | `$ielts-speaking` | Speaking topic clustering, reusable Part 2 stories, Part 3 follow-up questions, and expression upgrades |
 
 ## Install
 
-After publishing this repository to GitHub, install all four skills with the Codex skill installer:
+After publishing this repository to GitHub, install all five skills with the Codex skill installer:
 
 ```bash
 python "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
   --repo <owner>/ielts-codex-skills \
-  --path skills/ielts skills/ielts-writing skills/ielts-reading skills/ielts-speaking
+  --path skills/ielts skills/ielts-listening skills/ielts-writing skills/ielts-reading skills/ielts-speaking
 ```
 
 Restart Codex after installation.

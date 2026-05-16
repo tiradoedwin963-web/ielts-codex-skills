@@ -1,0 +1,7 @@
+interface:
+  display_name: "IELTS Listening"
+  short_description: "雅思听力错题诊断、精听复盘、答案格式和同义替换"
+  default_prompt: "Use $ielts-listening to analyze my IELTS listening mistakes and build a focused review task."
+
+policy:
+  allow_implicit_invocation: true
