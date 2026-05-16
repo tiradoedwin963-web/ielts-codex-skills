@@ -1,0 +1,7 @@
+interface:
+  display_name: "IELTS Reading"
+  short_description: "雅思阅读错题诊断、同义替换提取、题型逻辑拆解、日志和词表"
+  default_prompt: "Use $ielts-reading to analyze my IELTS reading mistakes and explain the evidence chain."
+
+policy:
+  allow_implicit_invocation: true

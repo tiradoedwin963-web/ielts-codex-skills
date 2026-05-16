@@ -1,0 +1,15 @@
+.DS_Store
+.obsidian/
+
+# Personal IELTS workspace files
+IELTS用户档案.md
+IELTS学习日志.md
+IELTS Word List.md
+IELTS单词复习日志.md
+IELTS学习计划.md
+*.local.md
+
+# Copyrighted or private study materials
+*.pdf
+*.PDF
+雅思A类全套*/

@@ -1,0 +1,7 @@
+interface:
+  display_name: "IELTS Writing"
+  short_description: "雅思写作 Task 1/2 审题、四维批改、改写建议、日志和词表"
+  default_prompt: "Use $ielts-writing to review my IELTS writing task with band criteria and revision advice."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "IELTS Coach"
+  short_description: "雅思目标分拆解、用户档案、备考规划、学习日志、带 IPA 音标和词性的错因词表和每日单词复习推送"
+  default_prompt: "Use $ielts to plan my IELTS preparation and route me to the right training module."
+
+policy:
+  allow_implicit_invocation: true

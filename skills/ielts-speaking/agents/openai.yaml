@@ -1,0 +1,7 @@
+interface:
+  display_name: "IELTS Speaking"
+  short_description: "雅思口语话题分组、Part 2 故事、Part 3 追问、日志和词表"
+  default_prompt: "Use $ielts-speaking to prepare IELTS Speaking Part 2 material and Part 3 follow-up answers."
+
+policy:
+  allow_implicit_invocation: true
